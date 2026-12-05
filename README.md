@@ -27,7 +27,12 @@ I don't come from a traditional tech degree, so I'm building my foundation from 
 - **CS50x: Introduction to Computer Science** — Harvard University (edX)  
   *Foundations of computer science, data structures, algorithms, C, Python, and SQL.*
   
-<img src="cs50x_certificate.png" alt="CS50x Certificate" width="450">
+ <img src="cs50x_certificate.png" alt="CS50x Certificate" width="450">
+
+- **Master's Degree in Digital Marketing & e-Commerce**  
+  *Web analytics, conversion funnels, customer acquisition metrics, and commercial strategy.*
+  
+  <img src="master_certificate.png" alt="CS50x Certificate" width="450">  
 
 ---
 
