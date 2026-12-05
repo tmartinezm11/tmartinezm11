@@ -10,7 +10,7 @@ I don't come from a traditional tech degree, so I'm building my foundation from 
 
 ### Languages
 
-`Spanish` · `Catalan` · `English` · `German` · `Italian`
+`German` · `English` · `Italian` · `Catalan` · `Spanish`
 
 ---
 
