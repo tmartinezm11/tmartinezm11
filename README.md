@@ -32,7 +32,7 @@ I don't come from a traditional tech degree, so I'm building my foundation from 
 - **Master's Degree in Digital Marketing & e-Commerce**  
   *Web analytics, conversion funnels, customer acquisition metrics, and commercial strategy.*
   
-  <img src="master_certificate.png" alt="Master's Degree" width="450">  
+<img src="master_certificate.png" alt="Master's Degree" width="450">  
 
 ---
 
