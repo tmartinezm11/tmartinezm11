@@ -8,6 +8,12 @@ I don't come from a traditional tech degree, so I'm building my foundation from 
 
 ---
 
+### Languages
+
+`Spanish` · `Catalan` · `English` · `German` · `Italian`
+
+---
+
 ### What I'm currently studying and practicing
 
 - **Cybersecurity:** Taking the *Junior Cybersecurity Analyst Career Path* by Cisco Networking Academy (networking, traffic analysis, offensive/defensive fundamentals, and log review).
@@ -45,6 +51,7 @@ I don't come from a traditional tech degree, so I'm building my foundation from 
 
 ### Contact
 
-If you work in data or cybersecurity—or you're also switching careers and want to chat or share feedback on my projects—feel free to reach out:
+If you work in data or cybersecurity, or you're also switching careers and want to chat or share feedback on my projects, feel free to reach out:
 
 - **LinkedIn:** [linkedin.com/in/tonimartinezmartinez](https://www.linkedin.com/in/tonimartinezmartinez/)
+- **Email:** [toni.martinez@myyahoo.com](mailto:toni.martinez@myyahoo.com)
