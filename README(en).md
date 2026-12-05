@@ -33,7 +33,7 @@ I don't come from a traditional tech degree, so I'm building my foundation from 
 
 ### First Published Project
 
-- **[Sales & Profitability Analysis — Superstore US](https://github.com/tmartinezm11/superstore-sales-profitability-powerbi)**  
+- **[Sales & Profitability Analysis — Superstore US](https://github.com/tmartinezm11/superstore-sales-profitability-powerbi)** (Spanish only) 
   My first end-to-end data analytics project. I took a historical dataset of nearly 10,000 sales, split the data into a star schema to prevent duplicates, and built a Power BI report to figure out why the company was losing money on certain products and states despite high sales volume.
 
 ---
