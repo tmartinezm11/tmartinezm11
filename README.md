@@ -22,9 +22,9 @@ I don't come from a traditional tech degree, so I'm building my foundation from 
 
 ---
 
-### Tools I've used so far
+### Tools and Languages I've used so far
 
-`SQL` · `Python` · `Power BI` · `Power Query` · `DAX` · `Linux` · `Git`
+`SQL` · `Python` · `JavaScript` · `HTML` · `CSS` · `DBeaver` · `C` · `Power BI` · `Power Query` · `DAX` · `Linux` · `Git` 
 
 ---
 
