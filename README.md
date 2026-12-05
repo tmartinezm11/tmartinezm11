@@ -1,45 +1,45 @@
-### Aquí Toni!
+### Toni here!
 
-Vengo del sector turístico y estoy cambiando de rumbo profesional hacia el **análisis de datos y la ciberseguridad**.
+I come from a background in tourism and I'm currently shifting my career toward **data analytics and cybersecurity**.
 
-Durante años mi trabajo ha consistido en tratar con clientes, cuadrar operativas y resolver problemas del día a día. Ahora estoy aplicando esa misma cabeza práctica a la parte técnica: aprender a ordenar datos desordenados, sacar conclusiones que sirvan para tomar decisiones y entender cómo se protegen los sistemas y la información.
+For years, my job has been about dealing with customers, keeping daily operations on track, and solving problems on the spot. Now I'm bringing that same practical mindset to the technical side: learning how to clean up messy datasets, pull out conclusions that actually help a business make decisions, and understand how systems and information are protected.
 
-No vengo de una carrera técnica, así que estoy construyendo mi base desde cero a base de práctica real, equivocarme, corregir y documentar lo que voy aprendiendo.
-
----
-
-### Qué estoy estudiando y practicando ahora
-
-* **Ciberseguridad:** Cursando el *Junior Cybersecurity Analyst Career Path* de Cisco Networking Academy (redes, análisis de tráfico, fundamentos ofensivos/defensivos y revisión de logs).
-* **Análisis de datos:** Cómo pasar de un Excel o CSV plano a un modelo de datos bien estructurado (Power Query, modelado en estrella, medidas en DAX y cuadros de mando en Power BI).
-* **Fundamentos de IA:** Cursando Hardvard University's CS50 Introduction to Artificial Intelligence with Python para entender cómo funcionan los algoritmos de búsqueda, probabilidad y aprendizaje automático por debajo.
+I don't come from a traditional tech degree, so I'm building my foundation from scratch through hands-on practice—making mistakes, fixing them, and documenting what I learn along the way.
 
 ---
 
-### Herramientas que uso hasta el momento
+### What I'm currently studying and practicing
+
+- **Cybersecurity:** Taking the *Junior Cybersecurity Analyst Career Path* by Cisco Networking Academy (networking, traffic analysis, offensive/defensive fundamentals, and log review).
+- **Data Analytics:** Learning how to turn a flat Excel or CSV file into a well-structured data model (Power Query, star schema modeling, DAX measures, and Power BI dashboards).
+- **AI Fundamentals:** Taking Harvard University's *CS50's Introduction to Artificial Intelligence with Python* to understand how search algorithms, probability, and machine learning work under the hood.
+
+---
+
+### Tools I've used so far
 
 `SQL` · `Python` · `Power BI` · `Power Query` · `DAX` · `Linux` · `Git`
 
 ---
 
-### Certificaciones y formación
+### Certifications & Education
 
-* **CS50x: Introduction to Computer Science** — Harvard University (edX)
-  *Bases de ciencias de la computación, estructuras de datos, algoritmos, C, Python y SQL.*
+- **CS50x: Introduction to Computer Science** — Harvard University (edX)  
+  *Foundations of computer science, data structures, algorithms, C, Python, and SQL.*
   
-<img src="cs50x_certificate.png" alt="Certificado CS50x" width="450">
+<img src="cs50x_certificate.png" alt="CS50x Certificate" width="450">
 
 ---
 
-### Primer proyecto publicado
+### First Published Project
 
-* **[Análisis de Rentabilidad y Descuentos — Superstore US](https://github.com/tmartinezm11/superstore-sales-profitability-powerbi)**  
-  Mi primer proyecto completo de análisis de datos. Cogí un histórico de casi 10.000 ventas, separé los datos en un modelo estrella para evitar duplicados y monté un informe en Power BI para averiguar por qué la empresa perdía dinero en ciertos productos y estados a pesar de vender mucho.
+- **[Sales & Profitability Analysis — Superstore US](https://github.com/tmartinezm11/superstore-sales-profitability-powerbi)**  
+  My first end-to-end data analytics project. I took a historical dataset of nearly 10,000 sales, split the data into a star schema to prevent duplicates, and built a Power BI report to figure out why the company was losing money on certain products and states despite high sales volume.
 
 ---
 
-### Contacto
+### Contact
 
-Si trabajas en datos o ciberseguridad, o también estás cambiando de sector y te apetece charlar o darme algún consejo sobre mis proyectos, puedes escribirme por aquí:
+If you work in data or cybersecurity—or you're also switching careers and want to chat or share feedback on my projects—feel free to reach out:
 
-* **LinkedIn:** [linkedin.com/in/tonimartinezmartinez](https://www.linkedin.com/in/tonimartinezmartinez/)
+- **LinkedIn:** [linkedin.com/in/tonimartinezmartinez](https://www.linkedin.com/in/tonimartinezmartinez/)
