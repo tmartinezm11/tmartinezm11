@@ -45,6 +45,7 @@ I don't come from a traditional tech degree, so I'm building my foundation from 
 ### First Published Project
 
 * **[NIST CSF 2.0 Gap Analysis — Healthcare Sector (Spain)](https://github.com/tmartinezm11/gap-analysis-ransomhouse-barcelona)**
+  
   * My first end-to-end GRC and cybersecurity risk assessment project. I evaluated a real-world hospital ransomware case study against the 6 core functions of NIST CSF 2.0, identified critical maturity gaps under Spain's ENS (High Category) and EU NIS2 requirements, and built a phased 12-month remediation roadmap with verifiable audit deliverables.
 
 ---
