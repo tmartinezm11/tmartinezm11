@@ -44,7 +44,7 @@ I don't come from a traditional tech degree, so I'm building my foundation from 
   </tr>
   <tr>
     <td align="center"><img src="intro_certificate.png" alt="Introduction to Cybersecurity (NetAcad)" width="380"></td>
-    <td align="center"><img src="segundo_certificado.png" alt="Segundo Certificado" width="380"></td>
+    <td align="center"><img src="networking_basics_certificate.png" alt="Networking Basics (NetAcad)" width="380"></td>
   </tr>
 </table>
 
