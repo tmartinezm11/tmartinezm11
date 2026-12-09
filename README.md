@@ -26,7 +26,7 @@ I don't come from a traditional tech degree, so I'm building my foundation from 
 
 ### Tools and Languages I've used so far
 
-`SQL` · `Python` · `JavaScript` · `HTML` · `CSS` · `DBeaver` · `C` · `Power BI` · `Power Query` · `DAX` · `Linux` · `Git` 
+`SQL` · `Python` · `JavaScript` · `HTML` · `CSS` · `DBeaver` · `C` · `Power BI` · `Power Query` · `DAX` · `Linux` · `Git` · `Cisco Packet Tracer` 
 
 ---
 
