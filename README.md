@@ -6,7 +6,7 @@ For years, my job has been about dealing with customers, keeping daily operation
 
 I don't come from a traditional tech degree, so I'm building my foundation from scratch through hands-on practice—making mistakes, fixing them, and documenting what I learn along the way.
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Green_Bay_Packers_logo.svg/100px-Green_Bay_Packers_logo.svg.png" alt="Green Bay Packers" width="22" align="absmiddle"> *Outside of tech & business: Green Bay Packers fan (Go Pack Go!🧀)
+<img src="packs.svg" alt="Green Bay Packers" width="22" align="absmiddle"> *Outside of tech & business: Green Bay Packers fan (Go Pack Go!🧀)
 
 ---
 
