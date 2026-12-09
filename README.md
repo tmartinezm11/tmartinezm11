@@ -35,9 +35,18 @@ I don't come from a traditional tech degree, so I'm building my foundation from 
   
  <img src="cs50x_certificate.png" alt="CS50x Certificate" width="450">
 
-| **Cybersecurity certificates**<br>*Junior Cybersecurity Analyst Path at Cisco Networking Academy* | 
-| :---: |
-| <img src="intro_certificate.png" alt="Introduction to Cybersecurity (NetAcad)" width="380"> | <img src="networking_basics_certificate.png" alt="Networking Basics (NetAcad)" width="380"> |
+<table>
+  <tr>
+    <th colspan="2" align="center">Cybersecurity certificates</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><em>Junior Cybersecurity Analyst Path at Cisco Networking Academy</em></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="intro_certificate.png" alt="Introduction to Cybersecurity (NetAcad)" width="380"></td>
+    <td align="center"><img src="segundo_certificado.png" alt="Segundo Certificado" width="380"></td>
+  </tr>
+</table>
 
 - **Master's Degree in Digital Marketing & e-Commerce**  
   *Web analytics, conversion funnels, customer acquisition metrics, and commercial strategy.*
