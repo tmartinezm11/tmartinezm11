@@ -30,6 +30,8 @@ I don't come from a traditional tech degree, so I'm building my foundation from 
 
 ### Certifications & Education
 
+For further information about check my wallet at <a href="https://www.credly.com/users/toni.martinez">Toni's Wallet at Credly</a>
+
 <table>
   <tr>
     <th align="center">CS50x Introduction to Computer Science at Harvard University (edX)</th>
