@@ -32,7 +32,7 @@ I don't come from a traditional tech degree, so I'm building my foundation from 
 
 ### Certifications & Education
 
-For further information about check my wallet at <a href="https://www.credly.com/users/toni.martinez">Toni's Wallet at Credly</a>
+For further information about C&E, check my wallet at <a href="https://www.credly.com/users/toni.martinez">Credly (external link)</a>
 
 <table>
   <tr>
