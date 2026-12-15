@@ -1,6 +1,6 @@
 ### Toni here!
 
-I come from a background in tourism and I'm currently shifting my career toward **data analytics and cybersecurity**.
+I come from a background in tourism and I'm currently shifting my career toward **cybersecurity and data analytics**.
 
 For years, my job has been about dealing with customers, keeping daily operations on track, and solving problems on the spot. Now I'm bringing that same practical mindset to the technical side: learning how to clean up messy datasets, pull out conclusions that actually help a business make decisions, and understand how systems and information are protected.
 
