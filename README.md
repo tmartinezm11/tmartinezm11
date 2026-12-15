@@ -89,5 +89,5 @@ For further information about my C&E, check my wallet at <a href="https://www.cr
 
 If you work in data or cybersecurity, or you're also switching careers and want to chat or share feedback on my projects, feel free to reach out:
 
-- **LinkedIn:** [linkedin.com/in/tonimartinezmartinez](https://www.linkedin.com/in/tonimartinezmartinez/)
+- **LinkedIn:** [linkedin.com/in/tonimartinezmartinez (external link)](https://www.linkedin.com/in/tonimartinezmartinez/)
 - **Email:** [toni.martinez@myyahoo.com](mailto:toni.martinez@myyahoo.com)
